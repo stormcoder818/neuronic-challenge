@@ -79,3 +79,6 @@ flutter run
 ## Notes
 - Code is small, readable, and oriented for quick iteration.
 - If time permits, add unit tests by swapping `HelmetApi` with a `FakeHelmetApi`.
+
+## Commit History
+See COMMIT_HISTORY.md for the intended steps.
